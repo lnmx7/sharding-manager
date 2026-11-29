@@ -1,0 +1,1 @@
+const { ShardingManager } = require('discord.js');,,// ملف البوت الأساسي (اللي فيه client.login),const manager = new ShardingManager('./bot.js', {,  token: process.env.TOKEN,,  totalShards: 'auto', // ديسكورد تحدد العدد المناسب,});,,manager.on('shardCreate', (shard) => console.log(`تم تشغيل الشارد #${shard.id}`));,,manager.spawn().catch(console.error);

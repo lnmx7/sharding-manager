@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/sharding-manager)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Sharding` `Scaling` `Large Bots` `Bot` `Code`
 
 ## 🚀 Setup

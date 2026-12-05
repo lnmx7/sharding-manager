@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/sharding-manager)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Sharding` `Scaling` `Large Bots` `Bot` `Code`
+`Discord` `discord.js` `Sharding` `Scaling` `Large Bots` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `sharder.js` file next to your bot file `bot.js` (change the name if yours differs)

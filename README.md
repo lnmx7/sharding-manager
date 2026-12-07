@@ -2,7 +2,7 @@
 
 > A ready sharding manager file to run your bot across several processes. Discord requires sharding at 2,500 servers, and the shard count is chosen automatically.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/sharding-manager)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/sharding-manager)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Sharding` `Scaling` `Large Bots` `Bot` `Code`
@@ -33,6 +33,6 @@ See [`sharder.js`](sharder.js).
 ملف مدير الشاردات الجاهز لتشغيل بوتك على عدة عمليات. ديسكورد تلزم بالشاردات عند 2500 سيرفر، والرقم يتحدد تلقائياً.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/sharding-manager/releases)
